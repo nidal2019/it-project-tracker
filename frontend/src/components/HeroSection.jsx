@@ -1,7 +1,23 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { Button } from './ui/button';
+import { useToast } from '../hooks/use-toast';
 
 const HeroSection = () => {
+  const { toast } = useToast();
+  
+  const handleLogin = () => {
+    toast({
+      title: "Login",
+      description: "Login functionality will be available soon!",
+    });
+  };
+  
+  const handleRegister = () => {
+    toast({
+      title: "Registration", 
+      description: "Registration functionality will be available soon!",
+    });
+  };
   return (
     <div className="relative h-[600px] bg-cover bg-center bg-no-repeat" 
          style={{
