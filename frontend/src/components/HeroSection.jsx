@@ -5,7 +5,7 @@ const HeroSection = () => {
   return (
     <div className="relative h-[600px] bg-cover bg-center bg-no-repeat" 
          style={{
-           backgroundImage: 'url(https://images.unsplash.com/photo-1715102961710-529b3c6009e6?q=80&w=2070)',
+           backgroundImage: 'url(https://images.pexels.com/photos/4474036/pexels-photo-4474036.jpeg?auto=compress&cs=tinysrgb&w=1920)',
            backgroundPosition: 'center center'
          }}>
       
