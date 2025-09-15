@@ -47,15 +47,17 @@ const HeroSection = () => {
           {/* Action Buttons */}
           <div className="flex flex-col space-y-4 w-80">
             <Button 
-              className="bg-slate-700 hover:bg-slate-800 text-white py-4 text-lg font-medium rounded-md transition-colors"
+              onClick={handleLogin}
+              className="bg-slate-700 hover:bg-slate-800 text-white py-4 text-lg font-medium rounded-md transition-all duration-200 hover:scale-105"
               size="lg"
             >
               Einloggen
             </Button>
             
             <Button 
+              onClick={handleRegister}
               variant="outline" 
-              className="bg-white hover:bg-gray-50 text-gray-700 border-gray-300 py-4 text-lg font-medium rounded-md transition-colors"
+              className="bg-white hover:bg-gray-50 text-gray-700 border-gray-300 py-4 text-lg font-medium rounded-md transition-all duration-200 hover:scale-105"
               size="lg"
             >
               Registrieren
