@@ -10,7 +10,7 @@ const HeroSection = () => {
          }}>
       
       {/* Overlay for better text readability */}
-      <div className="absolute inset-0 bg-black bg-opacity-20"></div>
+      <div className="absolute inset-0 bg-gradient-to-r from-white/30 to-transparent"></div>
       
       {/* KOSTAL Logo */}
       <div className="absolute top-8 left-8 z-20">
